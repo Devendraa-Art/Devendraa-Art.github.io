@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&family=Shadows+Into+Light&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&family=Pangolin&family=Shadows+Into+Light&display=swap');
+.para{
+    font-family: "Pangolin";
+}
+.imgsubtitle{
+    font-family:"Shadows into Light" ;
+}
+body {
+    font-family:"Jersey 15";
+    background-color:#75B9BF;
+    text-align: center;
+}
+img {
+    width: 900px;
+    height: 500px;
+    border-radius:45%;
+    border: 10px dashed;
+    border-color:#B7DDDA;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  box-sizing: border-box;
+  border: 10px solid #0d0352;
+}
